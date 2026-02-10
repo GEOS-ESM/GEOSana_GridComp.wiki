@@ -30,7 +30,7 @@ Notice the use of these fields in the analysis is determined by the parameter (n
 
 ### 3. Channel-specific settings
 
-This aerosol-affected radiance feature is only availabe in recent tags of GEOS-IT (viz., v5.29.4.7) and v5.44.x FP-like systems. In these, aerosol sensitive channels of say, IASI are already triggered (see iaero column of satinfo file). General studies employing this feature will require proper adjustments to IR instruments in satinfo.
+This aerosol-affected radiance feature is only availabe in recent tags of GEOS-IT (viz., [v5.29.4.7](https://github.com/GEOS-ESM/GEOSadas/releases/tag/v5.29.4.7)) and v5.44.x FP-like systems. In these, aerosol sensitive channels of say, IASI are already triggered (see iaero column of satinfo file). General studies employing this feature will require proper adjustments to IR instruments in satinfo.
 
 The iaero column trigger in satinfo doesn't affect results unless background fields are made available to GSI. 
 
