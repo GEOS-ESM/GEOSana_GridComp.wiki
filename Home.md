@@ -1,4 +1,4 @@
-### **GEOSana_GridComp**
+# **GEOSana_GridComp**
 
 This Wiki attempts to provide some documentation for some exceptional knobs available in the Atmospheric Analysis. 
 
@@ -8,7 +8,7 @@ This feature has been introduced in GSI quite some many years ago by  [Kim et al
 
 The following simple knobs trigger the use of aerosols in the CRTM brightness temperature similation:
 
-# 1. 3D-Aerosol Background and Restart fields
+### 1. 3D-Aerosol Background and Restart fields
 
 Editing GSI_GridComp.rc.tmpl in the FVHOME/run directory, the line:
 
@@ -20,7 +20,7 @@ should be reset to:
 
 The above implies the availability of aerosol-background fields, abkg.eta, files that will need to be read by GSI. These are to be treated as the meteorological, bkg.eta, are. That is, an experiment attempting to exercice the aerosol-affected radiance feature will need to provide restarts at the backgrond frequency, namely, files of the type abkgHH_eta_rst will need to be present in the recycle directory of the experiment (here HH means the hours from the model restart time).
 
-# 2. The Actual GSI trigger
+### 2. The Actual GSI trigger
 
 The ultimate GSI trigger for ingesting aerosol fields into the analysis is found in the anavinfo file, more specifically, the file in the FVHOME/run directory called, gmao_global_anavinfo.rc. 
 
@@ -28,7 +28,7 @@ To trigger aerosols in the analysis, the table `chem_guess` needs to include all
 
 Notice the use of these fields in the analysis is determined by the parameter (number) in the 4-th column of this table. The present default of 11, tells the analysis to use the aerosol fields in the forward model of the radiance assimilation (CRTM). This setting is such that aerosols are not a part of the control vector - this setting is not that which would be needed to get GSI to assimiate aerosol optical depth (for example). The setting for that is different and not a part of the comments in this particular Wiki page.
 
-# 3. Channel-specific settings
+### 3. Channel-specific settings
 
 This aerosol-affected radiance feature is only availabe in recent tags of GEOS-IT (viz., v5.29.4.7) and v5.44.x FP-like tags. In these, aerosol sensitive channels of say, IASI are already triggered (see iaero column of satinfo file). The trigger in satinfo only do anything when 3D aerosol fields are input of GSI. 
 
