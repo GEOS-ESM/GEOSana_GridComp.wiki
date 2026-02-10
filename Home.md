@@ -8,7 +8,7 @@ This feature has been introduced in GSI quite some many years ago by  [Kim et al
 
 The following simple knobs trigger the use of aerosols in the CRTM brightness temperature similation:
 
-# 1. 3D Aerosol Background and Restarts
+# 1. 3D-Aerosol Background and Restart fields
 
 Editing GSI_GridComp.rc.tmpl in the FVHOME/run directory, the line:
 
