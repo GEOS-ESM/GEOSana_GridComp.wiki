@@ -49,3 +49,4 @@ FINAL Jo:
 
 <img width="1144" height="545" alt="Untitled" src="https://github.com/user-attachments/assets/3221376f-8e68-44d2-9a9d-fc31399b7f8c" />
 
+As closely examined in Kim et al. (2018), GSI tends to accept slightly more observations when the aerosol-affected feature is employed. The effect after multiple cycles is also documented in that work.
