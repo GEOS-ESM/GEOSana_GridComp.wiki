@@ -35,3 +35,17 @@ This aerosol-affected radiance feature is only availabe in recent tags of GEOS-I
 The iaero column trigger in satinfo doesn't affect results unless background fields are made available to GSI. 
 
 **WARNING**: _At this point (Feb 2026), the user should be aware that only a small subset of all IR has been set to be treated as aerosol-sensitive. So, it is up to the user to be careful to set the iaero paramenters in satinfo for the relevant IR instruments in the experiment period of interest._
+
+### 4. Illustration: what to expect when feature is on
+
+Just as a brief illustration of the feature, the table below shows the change in Jo when the IASI instruments available for the GEOS-IT analysis on 12Z 29Mar2010 are similated taking into account their sensitivity to GOCART aerosols (left: control; right: aerosol-affected IASI)
+
+
+INITIAL Jo:
+
+<img width="1144" height="545" alt="Untitled" src="https://github.com/user-attachments/assets/e7f0d822-6fcb-48bb-9775-7e8d46322f30" />
+
+FINAL Jo:
+
+<img width="1144" height="545" alt="Untitled" src="https://github.com/user-attachments/assets/3221376f-8e68-44d2-9a9d-fc31399b7f8c" />
+
